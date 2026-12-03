@@ -309,6 +309,11 @@ namespace Content.Server.Ghost
 
             // Frontier: get admin status for entity.
             bool isAdmin = _admin.IsAdmin(entity);
+            if (!isAdmin)
+            {
+                RaiseNetworkEvent(new GhostWarpsResponseEvent(new List<GhostWarp>()), args.SenderSession.Channel);
+                return;
+            }
 
             var response = new GhostWarpsResponseEvent(GetPlayerWarps(entity).Concat(GetLocationWarps(isAdmin)).ToList()); // Frontier: add isAdmin
             RaiseNetworkEvent(response, args.SenderSession.Channel);
@@ -330,6 +335,10 @@ namespace Content.Server.Ghost
                 Log.Warning($"User {args.SenderSession.Name} tried to warp to an invalid entity id: {msg.Target}");
                 return;
             }
+
+            // Disable ghost warp for non-admins
+            if (!_admin.IsAdmin(attached))
+                return;
 
             // Frontier: check admin status when warping to admin-only warp points
             if (!_admin.IsAdmin(attached) &&
