@@ -1,6 +1,7 @@
 using Content.Shared.Examine;
+using Content.Shared.Traits.Assorted;
 
-namespace Content.Shared.Traits.Assorted;
+namespace Content.Server.Traits.Assorted;
 
 public sealed class ERPTraitSystem : EntitySystem
 {
@@ -12,6 +13,6 @@ public sealed class ERPTraitSystem : EntitySystem
 
     private void OnExamined(Entity<ERPTraitComponent> ent, ref ExaminedEvent args)
     {
-        args.PushMarkup(Loc.GetString("erp-trait-examined", ("target", ent.Owner)));
+        args.PushMarkup(Loc.GetString("erp-trait-examined"));
     }
 }
