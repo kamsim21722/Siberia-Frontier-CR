@@ -1,8 +1,6 @@
-using Robust.Shared.GameStates;
-
 namespace Content.Shared.Traits.Assorted;
 
-[RegisterComponent, NetworkedComponent]
+[RegisterComponent]
 public sealed partial class ERPTraitComponent : Component
 {
 }
