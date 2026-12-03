@@ -1,0 +1,7 @@
+- type: trait
+  id: ERPTrait
+  name: trait-erp-name
+  description: trait-erp-desc
+  category: Quirks
+  components:
+  - type: ERPTrait
