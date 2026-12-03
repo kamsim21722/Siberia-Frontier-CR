@@ -317,3 +317,17 @@
   - type: ConditionalSpawner
     prototypes:
     - MobWalter
+
+- type: entity
+  name: спавнер попугая Лопаты
+  id: SpawnMobParrotLopata
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: Mobs/Animals/parrot/parrot.rsi
+      state: parrot
+  - type: ConditionalSpawner
+    prototypes:
+    - MobParrotLopata
