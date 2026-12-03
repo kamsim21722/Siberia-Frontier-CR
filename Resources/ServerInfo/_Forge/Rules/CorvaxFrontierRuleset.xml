@@ -16,31 +16,7 @@
     <Box Orientation="Vertical" HorizontalAlignment="Left">
       <Box Orientation="Vertical">
         - [textlink="0. Не будь мудаком" link="CorvaxFrontierRuleZERO"]
-        - [textlink="1. Гриф" link="CorvaxFrontierRule1"]
-        - [textlink="2. Убийство" link="CorvaxFrontierRule2"]
-        <Box Margin="5" Orientation="Vertical" HorizontalAlignment="Left">
-          - [textlink="2.1 Эскалация" link="CorvaxFrontierRule2_1"]
-          - [textlink="2.2 Киллбоксы" link="CorvaxFrontierRule2_2"]
-        </Box>
-        - [textlink="3. Нарушение игровой атмосферы" link="CorvaxFrontierRule3"]
-        <Box Margin="5" Orientation="Vertical" HorizontalAlignment="Left">
-          - [textlink="3.1. Поддержание уважительной обстановки" link="CorvaxFrontierRule3_1"]
-          - [textlink="3.2. Окончание раунда" link="CorvaxFrontierRule3_2"]
-        </Box>
-        - [textlink="4. Нарушение логики персонажа." link="CorvaxFrontierRule4"]
-        <Box Margin="5" Orientation="Vertical" HorizontalAlignment="Left">
-          - [textlink="4.1 Метагейминг и использование мета-информации" link="CorvaxFrontierRule4_1"]
-          - [textlink="4.2 Выход из роли" link="CorvaxFrontierRule4_2"]
-        </Box>
-        - [textlink="5. Ответственная игра за антагонистов" link="CorvaxFrontierRule5"]
-        - [textlink="6. Мародёрство" link="CorvaxFrontierRule6"]
-        - [textlink="7. Безопасная зона аванпоста Фронтир" link="CorvaxFrontierRule7"]
-        <Box Margin="5" Orientation="Vertical" HorizontalAlignment="Left">
-        - [textlink="7.1 Небезопасные зоны сектора" link="CorvaxFrontierRule7_1"]
-        - [textlink="7.2 Опасные зоны сектора" link="CorvaxFrontierRule7_2"]
-        </Box>
-        - [textlink="8. ERP" link="CorvaxFrontierRule8"]
-        - [textlink="9. Нечестная игра" link="CorvaxFrontierRule9"]
+       
       </Box>
     </Box>
   </ColorBox>
